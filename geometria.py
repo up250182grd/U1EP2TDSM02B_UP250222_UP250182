@@ -3,5 +3,9 @@
 print("Módulo de geometría activo.")
 
 # === ZONA DE OPERACIONES ===
+base = 5
+altura = 10
+area = base * altura
+print("El área del rectángulo es:", area)
 
 # ===========================
